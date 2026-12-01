@@ -1,0 +1,51 @@
+name: 不具合報告
+description: 動作しない・表示がおかしいなどの不具合を報告する
+title: "[不具合] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不具合の報告ありがとうございます。
+        Issues は公開されます。個人情報やパスワード等は記載しないでください。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 不具合の概要
+      description: 何が起きたかを簡潔に教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: どんな操作をしたら起きたか、順番に書いてください。
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動作
+    validations:
+      required: false
+  - type: input
+    id: app_version
+    attributes:
+      label: アプリのバージョン
+      description: 例：1.6.6
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: 使用環境
+      description: 例：iPhone 16 Pro / iOS 27、カメラ α7C II（ファームウェア x.xx）、接続方法 Bluetooth / Wi-Fi
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: 追加情報
+      description: スクリーンショットの説明など、参考になる情報があればどうぞ（画像に個人情報が含まれていないか確認してください）。
+    validations:
+      required: false
