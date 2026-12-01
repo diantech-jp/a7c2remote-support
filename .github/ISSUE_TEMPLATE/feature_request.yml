@@ -1,0 +1,38 @@
+name: 改善要望
+description: 欲しい機能や改善案を提案する
+title: "[要望] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        alpha remote への改善要望ありがとうございます。
+        Issues は公開されます。個人情報やパスワード等は記載しないでください。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 要望の概要
+      description: どんな機能・改善が欲しいか、簡潔に教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: 困っていること・背景
+      description: 現在の使い方で何に困っているか、どんな場面で必要かを教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: 撮影シーン・使い方
+      description: 例：風景撮影でブラケットを使いたい、動画撮影中に〇〇したい、など。
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: 追加情報
+      description: アプリのバージョン、iPhone とカメラの機種名など、参考になる情報があればどうぞ。
+    validations:
+      required: false
